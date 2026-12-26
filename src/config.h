@@ -24,7 +24,7 @@ constexpr float CURSOR_GAIN_MAX = 8.0f;
 #define ROTATE_180 0
 // タッチ座標の反転（表示に対してタッチの向きが合わないときに変更）
 #define TOUCH_FLIP_X 0
-#define TOUCH_FLIP_Y 1
+#define TOUCH_FLIP_Y 0
 
 // ---- バックライト ----
 constexpr uint32_t DIM_AFTER_MS = 10000;   // 無操作でこの時間たったら減光
