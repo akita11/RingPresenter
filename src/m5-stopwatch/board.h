@@ -14,6 +14,11 @@ constexpr int TAP_SLOP_PX = 8;  // これ以上動いたらタップではなく
 constexpr float CURSOR_GAIN = 1.2f;
 constexpr float CURSOR_ACCEL = 5.1f;
 constexpr float CURSOR_GAIN_MAX = 6.4f;
+// 指の位置の平滑化（0で使わない）
+constexpr float CURSOR_SMOOTH_HZ = 0;
+constexpr float CURSOR_SMOOTH_BETA = 0;
+constexpr float CURSOR_SPEED_HZ = 0;
+constexpr float CURSOR_DEADBAND_PX = 0;
 
 // 上下を逆に着けるときは1（表示とタッチをまとめて180度回す）
 #define ROTATE_180 0

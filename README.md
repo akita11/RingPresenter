@@ -28,7 +28,7 @@ BLE HIDのマウス＋キーボードとして動作するため、PC側に専�
 |---|---|---|
 | Waveshare 1.75C | 大ボタン（PWR） | 小ボタン（BOOT） |
 | Waveshare 1.75 | PWRボタン | BOOTボタン |
-| StopWatch | Aボタン（黄） | Bボタン（青） |
+| StopWatch | Bボタン（青） | Aボタン（黄） |
 
 - WaveshareのPWRボタンは電源ボタンを兼ねるため、電源を切る長押しでも、押した時点で1枚送る
 - 0.5秒より長く触れて離した場合と、なぞった直後（0.15秒以内）の再接触は、タップとして扱わない
@@ -69,6 +69,7 @@ PCのBluetooth設定で上の表のデバイス名を選んでペアリングす
 | `TOUCH_FLIP_X`, `TOUCH_FLIP_Y` | カーソルやタップの向きが逆のとき、その軸の値を変える |
 | `ROTATE_180` | 上下を逆に着けるときは1（表示とタッチの両方が回転） |
 | `CURSOR_GAIN`, `CURSOR_ACCEL`, `CURSOR_GAIN_MAX` | カーソルの速さと加速 |
+| `CURSOR_SMOOTH_HZ`, `CURSOR_SMOOTH_BETA`, `CURSOR_SPEED_HZ`, `CURSOR_DEADBAND_PX` | カーソルのふらつき防止（Waveshareのみ使用） |
 | `TAP_SLOP_PX` | タップとなぞりを分ける移動量 |
 | `BRIGHT_ON`, `BRIGHT_DIM` | 画面の明るさ |
 

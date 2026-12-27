@@ -66,7 +66,7 @@ void loop() {
     lastTouchMs = now;
     const TouchPoint p = touchRead();
     if (p.down) uiWake(now);
-    const Gesture g = gesture.update(p.down, p.x, p.y, now);
+    const Gesture g = gesture.update(p.down, p.x, p.y, now, p.contact);
     switch (g.type) {
       case GestureType::Move:
         bleMove(g.dx, g.dy);
