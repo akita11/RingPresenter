@@ -1,5 +1,5 @@
-// 充電ICの初期化と電池残量
+// 電源まわりとボードの初期化（実装は機種ごとのフォルダ）
 #pragma once
 
-void powerBegin();     // Wire.begin()の後に呼ぶ
-int batteryPercent();  // 0-100、電池電圧が読めなければ-1
+void powerBegin();     // 最初に呼ぶ。I2Cバスの初期化も含む
+int batteryPercent();  // 0-100、電池がないなど読めなければ-1

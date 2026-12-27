@@ -32,6 +32,14 @@ bool pmuUpdate(uint8_t reg, uint8_t clearMask, uint8_t setMask) {
 }  // namespace
 
 void powerBegin() {
+  pinMode(PIN_LED, INPUT_PULLUP);  // LED消灯
+  pinMode(PIN_BACK_EN, OUTPUT);
+  digitalWrite(PIN_BACK_EN, HIGH);
+  delay(20);
+
+  Wire.begin(PIN_I2C_SDA, PIN_I2C_SCL, 400000);
+  Wire.setTimeOut(20);
+
   pinMode(PIN_BAT_EN, OUTPUT);
   digitalWrite(PIN_BAT_EN, HIGH);
   pinMode(PIN_BAT_ADC, INPUT);

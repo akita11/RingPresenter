@@ -1,4 +1,4 @@
-// CST816T タッチコントローラ
+// タッチパネル（実装は機種ごとのフォルダ）
 #pragma once
 
 struct TouchPoint {
@@ -7,5 +7,5 @@ struct TouchPoint {
   int y = 0;
 };
 
-bool touchBegin();  // Wire.begin()の後に呼ぶ
+bool touchBegin();  // powerBegin()の後に呼ぶ
 TouchPoint touchRead();
