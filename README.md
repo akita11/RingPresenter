@@ -12,6 +12,7 @@ BLE HIDのマウス＋キーボードとして動作するため、PC側に専�
 | `waveshare-amoled-175c` | Waveshare ESP32-S3-Touch-AMOLED-1.75C（1.75インチ円形、アルミケース） | CharmPresenter |
 | `waveshare-amoled-175` | Waveshare ESP32-S3-Touch-AMOLED-1.75 / 1.75-B / 1.75-G（1.75Cとはピン配置が異なる） | CharmPresenter |
 | `m5-stopwatch` | M5Stack StopWatch（1.75インチ円形） | StopWatchPresenter |
+※「T-QT C6」は日本の「技適」をとっていない機種ですので、日本での使用はできません。
 
 ## 操作
 
